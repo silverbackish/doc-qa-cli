@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-qa-cli"
+version = "0.1.0"
+description = "Production-grade Python CLI tool for automated document pre-labeling, OCR extraction, and QA auditing."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0",
+    "numpy>=1.20.0",
+    "opencv-python>=4.5.0",
+]
+
+[project.scripts]
+doc-qa = "doc_qa.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["doc_qa*"]

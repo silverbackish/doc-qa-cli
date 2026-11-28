@@ -1,0 +1,2678 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "doc_001.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 2,
+      "file_name": "doc_002.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 3,
+      "file_name": "doc_003.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 4,
+      "file_name": "doc_004.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 5,
+      "file_name": "doc_005.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 6,
+      "file_name": "doc_006.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 7,
+      "file_name": "doc_007.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 8,
+      "file_name": "doc_008.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 9,
+      "file_name": "doc_009.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 10,
+      "file_name": "doc_010.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 11,
+      "file_name": "doc_011.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 12,
+      "file_name": "doc_012.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 13,
+      "file_name": "doc_013.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 14,
+      "file_name": "doc_014.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 15,
+      "file_name": "doc_015.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 16,
+      "file_name": "doc_016.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 17,
+      "file_name": "doc_017.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 18,
+      "file_name": "doc_018.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 19,
+      "file_name": "doc_019.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": 20,
+      "file_name": "doc_020.jpg",
+      "width": 800,
+      "height": 1000
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$7007.10",
+        "normalized_value": 7007.1,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "21/05/2026",
+        "normalized_value": "2026-05-21",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 3,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-26830",
+        "normalized_value": "ACC-26830",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 4,
+      "image_id": 1,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446807197710\u2448",
+        "normalized_value": "807197710",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 5,
+      "image_id": 1,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "30-1907910",
+        "normalized_value": "30-1907910",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 6,
+      "image_id": 1,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-655-5136",
+        "normalized_value": "5556555136",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 7,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$1152.84",
+        "normalized_value": 1152.84,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 8,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "05/09/2026",
+        "normalized_value": "2026-09-05",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 9,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-76688",
+        "normalized_value": "ACC-76688",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 10,
+      "image_id": 2,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446500065914\u2448",
+        "normalized_value": "500065914",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 11,
+      "image_id": 2,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "71-9780327",
+        "normalized_value": "71-9780327",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 12,
+      "image_id": 2,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-641-1274",
+        "normalized_value": "5556411274",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 13,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$4597.48",
+        "normalized_value": 4597.48,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 14,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "10/02/2026",
+        "normalized_value": "2026-02-10",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 15,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-92724",
+        "normalized_value": "ACC-92724",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 16,
+      "image_id": 3,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446544883813\u2448",
+        "normalized_value": "544883813",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 17,
+      "image_id": 3,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "86-9543584",
+        "normalized_value": "86-9543584",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 18,
+      "image_id": 3,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-163-3530",
+        "normalized_value": "5551633530",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 19,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$9843.92",
+        "normalized_value": 9843.92,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 20,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "02/11/2026",
+        "normalized_value": "2026-11-02",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 21,
+      "image_id": 4,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-31911",
+        "normalized_value": "ACC-31911",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 22,
+      "image_id": 4,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446268647339\u2448",
+        "normalized_value": "268647339",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 23,
+      "image_id": 4,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "68-7782117",
+        "normalized_value": "68-7782117",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 24,
+      "image_id": 4,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-146-2744",
+        "normalized_value": "5551462744",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 25,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$4988.84",
+        "normalized_value": 4988.84,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 26,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "11/09/2026",
+        "normalized_value": "2026-09-11",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 27,
+      "image_id": 5,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-89193",
+        "normalized_value": "ACC-89193",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 28,
+      "image_id": 5,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446465860584\u2448",
+        "normalized_value": "465860584",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 29,
+      "image_id": 5,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "33-6497857",
+        "normalized_value": "33-6497857",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 30,
+      "image_id": 5,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-370-8164",
+        "normalized_value": "5553708164",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 31,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$7383.74",
+        "normalized_value": 7383.74,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 32,
+      "image_id": 6,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "26/04/2026",
+        "normalized_value": "2026-04-26",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 33,
+      "image_id": 6,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-12592",
+        "normalized_value": "ACC-12592",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 34,
+      "image_id": 6,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446702586735\u2448",
+        "normalized_value": "702586735",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 35,
+      "image_id": 6,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "81-3906293",
+        "normalized_value": "81-3906293",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 36,
+      "image_id": 6,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-334-8547",
+        "normalized_value": "5553348547",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 37,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$4864.16",
+        "normalized_value": 4864.16,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 38,
+      "image_id": 7,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "27/08/2026",
+        "normalized_value": "2026-08-27",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 39,
+      "image_id": 7,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-79105",
+        "normalized_value": "ACC-79105",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 40,
+      "image_id": 7,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446830366916\u2448",
+        "normalized_value": "830366916",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 41,
+      "image_id": 7,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "33-2556501",
+        "normalized_value": "33-2556501",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 42,
+      "image_id": 7,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-181-7491",
+        "normalized_value": "5551817491",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 43,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$1996.68",
+        "normalized_value": 1996.68,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 44,
+      "image_id": 8,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "17/02/2026",
+        "normalized_value": "2026-02-17",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 45,
+      "image_id": 8,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-50968",
+        "normalized_value": "ACC-50968",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 46,
+      "image_id": 8,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446377544445\u2448",
+        "normalized_value": "377544445",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 47,
+      "image_id": 8,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "26-1905586",
+        "normalized_value": "26-1905586",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 48,
+      "image_id": 8,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-131-8597",
+        "normalized_value": "5551318597",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 49,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$745.52",
+        "normalized_value": 745.52,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 50,
+      "image_id": 9,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "03/07/2026",
+        "normalized_value": "2026-07-03",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 51,
+      "image_id": 9,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-39429",
+        "normalized_value": "ACC-39429",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 52,
+      "image_id": 9,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446197527928\u2448",
+        "normalized_value": "197527928",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 53,
+      "image_id": 9,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "21-2405032",
+        "normalized_value": "21-2405032",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 54,
+      "image_id": 9,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-834-3142",
+        "normalized_value": "5558343142",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 55,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$9114.70",
+        "normalized_value": 9114.7,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 56,
+      "image_id": 10,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "06/07/2026",
+        "normalized_value": "2026-07-06",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 57,
+      "image_id": 10,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-65974",
+        "normalized_value": "ACC-65974",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 58,
+      "image_id": 10,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446739052767\u2448",
+        "normalized_value": "739052767",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 59,
+      "image_id": 10,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "41-9789808",
+        "normalized_value": "41-9789808",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 60,
+      "image_id": 10,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-634-4982",
+        "normalized_value": "5556344982",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 61,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$2034.62",
+        "normalized_value": 2034.62,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 62,
+      "image_id": 11,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "07/06/2026",
+        "normalized_value": "2026-06-07",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 63,
+      "image_id": 11,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-48300",
+        "normalized_value": "ACC-48300",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 64,
+      "image_id": 11,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446803330309\u2448",
+        "normalized_value": "803330309",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 65,
+      "image_id": 11,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "20-2377341",
+        "normalized_value": "20-2377341",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 66,
+      "image_id": 11,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-974-3829",
+        "normalized_value": "5559743829",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 67,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$1860.78",
+        "normalized_value": 1860.78,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 68,
+      "image_id": 12,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "11/08/2026",
+        "normalized_value": "2026-08-11",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 69,
+      "image_id": 12,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-75141",
+        "normalized_value": "ACC-75141",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 70,
+      "image_id": 12,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446710057143\u2448",
+        "normalized_value": "710057143",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 71,
+      "image_id": 12,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "29-1877510",
+        "normalized_value": "29-1877510",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 72,
+      "image_id": 12,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-189-2405",
+        "normalized_value": "5551892405",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 73,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$2051.55",
+        "normalized_value": 2051.55,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 74,
+      "image_id": 13,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "18/07/2026",
+        "normalized_value": "2026-07-18",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 75,
+      "image_id": 13,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-56736",
+        "normalized_value": "ACC-56736",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 76,
+      "image_id": 13,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446245796571\u2448",
+        "normalized_value": "245796571",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 77,
+      "image_id": 13,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "50-7972446",
+        "normalized_value": "50-7972446",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 78,
+      "image_id": 13,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-404-9664",
+        "normalized_value": "5554049664",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 79,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$2926.41",
+        "normalized_value": 2926.41,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 80,
+      "image_id": 14,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "16/12/2026",
+        "normalized_value": "2026-12-16",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 81,
+      "image_id": 14,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-99923",
+        "normalized_value": "ACC-99923",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 82,
+      "image_id": 14,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446656798075\u2448",
+        "normalized_value": "656798075",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 83,
+      "image_id": 14,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "82-2677166",
+        "normalized_value": "82-2677166",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 84,
+      "image_id": 14,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-391-9940",
+        "normalized_value": "5553919940",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 85,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$5995.16",
+        "normalized_value": 5995.16,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 86,
+      "image_id": 15,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "28/07/2026",
+        "normalized_value": "2026-07-28",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 87,
+      "image_id": 15,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-16129",
+        "normalized_value": "ACC-16129",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 88,
+      "image_id": 15,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446897158022\u2448",
+        "normalized_value": "897158022",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 89,
+      "image_id": 15,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "42-2831159",
+        "normalized_value": "42-2831159",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 90,
+      "image_id": 15,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-430-2693",
+        "normalized_value": "5554302693",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 91,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$388.81",
+        "normalized_value": 388.81,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 92,
+      "image_id": 16,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "20/02/2026",
+        "normalized_value": "2026-02-20",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 93,
+      "image_id": 16,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-49668",
+        "normalized_value": "ACC-49668",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 94,
+      "image_id": 16,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446709865272\u2448",
+        "normalized_value": "709865272",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 95,
+      "image_id": 16,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "71-4060013",
+        "normalized_value": "71-4060013",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 96,
+      "image_id": 16,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-778-8042",
+        "normalized_value": "5557788042",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 97,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$5273.97",
+        "normalized_value": 5273.97,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 98,
+      "image_id": 17,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "24/06/2026",
+        "normalized_value": "2026-06-24",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 99,
+      "image_id": 17,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-23557",
+        "normalized_value": "ACC-23557",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 100,
+      "image_id": 17,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446338851205\u2448",
+        "normalized_value": "338851205",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 101,
+      "image_id": 17,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "26-2833454",
+        "normalized_value": "26-2833454",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 102,
+      "image_id": 17,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-592-3769",
+        "normalized_value": "5555923769",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 103,
+      "image_id": 18,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$8207.20",
+        "normalized_value": 8207.2,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 104,
+      "image_id": 18,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "02/02/2026",
+        "normalized_value": "2026-02-02",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 105,
+      "image_id": 18,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-26869",
+        "normalized_value": "ACC-26869",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 106,
+      "image_id": 18,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446513282058\u2448",
+        "normalized_value": "513282058",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 107,
+      "image_id": 18,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "29-4022308",
+        "normalized_value": "29-4022308",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 108,
+      "image_id": 18,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-436-8807",
+        "normalized_value": "5554368807",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 109,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$5714.58",
+        "normalized_value": 5714.58,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 110,
+      "image_id": 19,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "05/04/2026",
+        "normalized_value": "2026-04-05",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 111,
+      "image_id": 19,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-93653",
+        "normalized_value": "ACC-93653",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 112,
+      "image_id": 19,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446923518732\u2448",
+        "normalized_value": "923518732",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 113,
+      "image_id": 19,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "67-4225394",
+        "normalized_value": "67-4225394",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 114,
+      "image_id": 19,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-708-8801",
+        "normalized_value": "5557088801",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 115,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        520.0,
+        350.0,
+        224.0,
+        80.0
+      ],
+      "area": 17920.0,
+      "iscrowd": 0,
+      "score": 0.92,
+      "attributes": {
+        "predicted_text": "$7857.42",
+        "normalized_value": 7857.42,
+        "det_confidence": 0.92,
+        "ocr_confidence": 0.91,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 116,
+      "image_id": 20,
+      "category_id": 2,
+      "bbox": [
+        520.0,
+        150.0,
+        224.0,
+        70.0
+      ],
+      "area": 15680.0,
+      "iscrowd": 0,
+      "score": 0.89,
+      "attributes": {
+        "predicted_text": "09/05/2026",
+        "normalized_value": "2026-05-09",
+        "det_confidence": 0.89,
+        "ocr_confidence": 0.95,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 117,
+      "image_id": 20,
+      "category_id": 3,
+      "bbox": [
+        80.0,
+        350.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.85,
+      "attributes": {
+        "predicted_text": "ACC-10951",
+        "normalized_value": "ACC-10951",
+        "det_confidence": 0.85,
+        "ocr_confidence": 0.86,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 118,
+      "image_id": 20,
+      "category_id": 4,
+      "bbox": [
+        40.0,
+        850.0,
+        720.0,
+        100.0
+      ],
+      "area": 72000.0,
+      "iscrowd": 0,
+      "score": 0.94,
+      "attributes": {
+        "predicted_text": "\u2446568195451\u2448",
+        "normalized_value": "568195451",
+        "det_confidence": 0.94,
+        "ocr_confidence": 0.96,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 119,
+      "image_id": 20,
+      "category_id": 5,
+      "bbox": [
+        80.0,
+        550.0,
+        240.0,
+        70.0
+      ],
+      "area": 16800.0,
+      "iscrowd": 0,
+      "score": 0.8,
+      "attributes": {
+        "predicted_text": "35-1766685",
+        "normalized_value": "35-1766685",
+        "det_confidence": 0.8,
+        "ocr_confidence": 0.84,
+        "regex_valid": true
+      }
+    },
+    {
+      "id": 120,
+      "image_id": 20,
+      "category_id": 6,
+      "bbox": [
+        440.0,
+        550.0,
+        280.0,
+        70.0
+      ],
+      "area": 19600.0,
+      "iscrowd": 0,
+      "score": 0.82,
+      "attributes": {
+        "predicted_text": "555-717-3018",
+        "normalized_value": "5557173018",
+        "det_confidence": 0.82,
+        "ocr_confidence": 0.89,
+        "regex_valid": true
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "amount_numeric",
+      "supercategory": "financial_document"
+    },
+    {
+      "id": 2,
+      "name": "date_field",
+      "supercategory": "financial_document"
+    },
+    {
+      "id": 3,
+      "name": "account_or_id_number",
+      "supercategory": "financial_document"
+    },
+    {
+      "id": 4,
+      "name": "micr_code",
+      "supercategory": "financial_document"
+    },
+    {
+      "id": 5,
+      "name": "tax_id",
+      "supercategory": "financial_document"
+    },
+    {
+      "id": 6,
+      "name": "phone_number",
+      "supercategory": "financial_document"
+    }
+  ]
+}
