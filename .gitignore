@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Raw customer scans, generated deliverables, archives, and PII outputs (NEVER commit)
+*.zip
+*.tar.gz
+redacted_delivery/
+unredacted/
+output_run/
+training_build/
+synthetic_data/
+benchmarks/
+tmp/
+scratch/

@@ -1,87 +1,90 @@
-import os
 import json
+import os
+
 
 def generate_markdown_report(audit_dir: str, output_path: str) -> str:
     """
-    Generates a quantitative Markdown QA summary with exact numbers:
-    precision, recall, CER, rejection rate, and flagged image IDs.
+    Generates a Karmyug AI Vendor Rubric compliant Markdown QA report from `audit_summary.json`
+    and `qa_records.json` (`doc-qa-kve/0.1` pipeline).
     """
     summary_path = os.path.join(audit_dir, "audit_summary.json")
     records_path = os.path.join(audit_dir, "qa_records.json")
 
     summary = {}
     if os.path.exists(summary_path):
-        with open(summary_path, 'r', encoding='utf-8') as f:
+        with open(summary_path, "r", encoding="utf-8") as f:
             summary = json.load(f)
 
     records = []
     if os.path.exists(records_path):
-        with open(records_path, 'r', encoding='utf-8') as f:
+        with open(records_path, "r", encoding="utf-8") as f:
             records = json.load(f)
 
-    total_docs = summary.get("total_images", 0)
-    total_fields = summary.get("total_fields", 0)
-    passed = summary.get("passed_count", 0)
-    needs_review = summary.get("needs_review_count", 0)
-    flagged = summary.get("flagged_count", 0)
-    mean_iou = summary.get("mean_iou", 0.0)
-    mean_cer = summary.get("mean_cer", 0.0)
-    precision = summary.get("precision", 0.0)
-    recall = summary.get("recall", 0.0)
-    rejection_rate = summary.get("rejection_rate", 0.0)
-    flagged_ids = summary.get("flagged_image_ids", [])
-    anomaly_details = summary.get("anomaly_details", {})
+    total_pages = summary.get("total_pages", 0)
+    accepted = summary.get("accepted_pages", 0)
+    rework = summary.get("rework_pages", 0)
+    rejected = summary.get("rejected_pages", 0)
+    acc_rate = summary.get("acceptance_rate", 0.0)
+    gate_ok = summary.get("batch_passed_95_gate", False)
+    pii_leaks = summary.get("zero_tolerance_pii_violations", 0)
+    reclassified = summary.get("reclassified_documents", 0)
+    total_lines = summary.get("total_lines_evaluated", 0)
+    total_words = summary.get("total_words_evaluated", 0)
+    total_fields = summary.get("total_fields_evaluated", 0)
+    line_iou = summary.get("mean_line_iou", 0.0)
+    word_iou = summary.get("mean_word_iou", 0.0)
+    line_prec = summary.get("mean_line_precision", 0.0)
+    line_rec = summary.get("mean_line_recall", 0.0)
+    cer = summary.get("mean_cer", 0.0)
+    wer = summary.get("mean_wer", 0.0)
+    field_f1 = summary.get("mean_field_f1", 0.0)
 
-    md_content = f"""# 📑 Quantitative Document QA Audit Report
+    gate_badge = "PASS (>=95% & 0 PII Leaks)" if gate_ok else "NEEDS REWORK / REVIEW"
 
-## 📊 Executive Summary
+    md = f"""# Karmyug AI Document Annotation & Advanced PII QA Report (`doc-qa-kve/0.1`)
 
-This report provides an automated quantitative quality-assurance (QA) audit on real-world numerical documents (bank cheques, thermal receipts, invoices, and application forms).
+## Executive Summary
 
-| Metric | Value | Status / Benchmark |
+| Metric | Value | Karmyug AI Rubric Target |
 | :--- | :--- | :--- |
-| **Total Documents Audited** | `{total_docs}` | Complete Batch |
-| **Total Fields Extracted** | `{total_fields}` | All Categories |
-| **Passed Quality Gate** | `{passed} ({precision * 100:.1f}%)` | 🎯 Target > 85% |
-| **Needs Human Review** | `{needs_review}` | Routing Queue |
-| **Flagged Anomalies / Jitter** | `{flagged}` | Review Required |
-| **Mean Bounding Box IoU** | `{mean_iou:.4f}` | 🎯 Target > 0.65 |
-| **Mean Digit CER** | `{mean_cer:.4f}` | 🎯 Target < 0.10 |
-| **Batch Rejection Rate** | `{rejection_rate * 100:.1f}%` | Threshold Filter |
-| **Straight-Lining Detected** | `{anomaly_details.get('straight_lining_detected', False)}` | Batch Uniformity Check |
+| **Total Pages Audited** | `{total_pages}` | Full Batch Automated Gate |
+| **Batch Acceptance Gate** | **{gate_badge}** | >= 95.0% Accept & 0 Zero-Tolerance Faults |
+| **Accepted Pages (`Accept`)** | `{accepted} ({acc_rate * 100:.1f}%)` | Target >= 95.0% |
+| **Rework Queue (`Rework`)** | `{rework}` | Routed to `needs_human_review.jsonl` |
+| **Rejected Pages (`Reject`)** | `{rejected}` | Excluded / Schema or PII Fault |
+| **Zero-Tolerance PII Leaks** | `{pii_leaks}` | Must be `0` |
+| **Customer Labels Re-Generalized** | `{reclassified}` | Tracked in `file_mapping.csv` |
+| **Total Lines / Words / KV Fields** | `{total_lines}` / `{total_words}` / `{total_fields}` | 4-Point Polygon + KVE Spec |
+| **Mean 4-Pt Polygon Line IoU** | `{line_iou:.4f}` | Target >= 0.70 |
+| **Mean 4-Pt Polygon Word IoU** | `{word_iou:.4f}` | Target >= 0.60 |
+| **Line Precision / Recall** | `{line_prec * 100:.1f}%` / `{line_rec * 100:.1f}%` | 1-to-1 Hungarian Matching |
+| **Mean Unicode CER / WER** | `{cer:.4f}` / `{wer:.4f}` | Target CER < 0.05 |
+| **Key-Value Field F1** | `{field_f1:.4f}` | Dynamic Domain KVE |
 
 ---
 
-## 🔍 Detailed Field Breakdown & Error Analysis
+## Per-Page Audit Breakdown
 
-- **Precision:** `{precision * 100:.2f}%`
-- **Recall:** `{recall * 100:.2f}%`
-- **Batch Rejection Rate:** `{rejection_rate * 100:.2f}%`
-- **Flagged Image IDs:** `{', '.join(map(str, flagged_ids)) if flagged_ids else 'None'}`
-
-### 🚨 Flagged Images & Failure Reasons
+| Page ID | Verified `doc_type` | Outcome | Schema OK | PII Clean | Line IoU | CER | Field F1 | Notes / Failure Reasons |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 """
 
-    flagged_records = [r for r in records if r.get("status") in ["flagged", "needs_human_review"]]
-    if flagged_records:
-        md_content += "\n| Image ID | File Name | Field Name | Status | Failure Reasons | IoU | CER |\n"
-        md_content += "| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n"
-        for r in flagged_records[:25]: # limit table size
-            reasons = "; ".join(r.get("failure_reasons", ["Review needed"]))
-            md_content += f"| {r.get('image_id')} | {r.get('file_name')} | {r.get('field_name')} | **{r.get('status')}** | {reasons} | {r.get('iou', 0):.2f} | {r.get('cer', 0):.2f} |\n"
+    if records:
+        for r in records:
+            liou_s = f"{r['line_iou']:.3f}" if r.get("line_iou") is not None else "N/A"
+            cer_s = f"{r['cer']:.3f}" if r.get("cer") is not None else "N/A"
+            ff1_s = f"{r['field_f1']:.3f}" if r.get("field_f1") is not None else "N/A"
+            notes = "; ".join(r.get("failure_reasons", []) + r.get("minor_notes", [])) or "Clean"
+            pii_ok = "No" if r.get("zero_tolerance_pii_leak") else "Yes"
+            md += (
+                f"| `{r.get('page_id')}` | `{r.get('doc_type')}` | **{r.get('outcome')}** "
+                f"| {r.get('schema_valid')} | {pii_ok} | {liou_s} | {cer_s} | {ff1_s} | {notes} |\n"
+            )
     else:
-        md_content += "\n*No anomalous or flagged images detected in this batch.*\n"
+        md += "| *No records* | - | - | - | - | - | - | - | - |\n"
 
-    md_content += """
----
-
-## 📌 Recommendations & Next Steps
-1. **Human-in-the-Loop Queue:** Route items in `needs_human_review.jsonl` to annotators for manual correction of low-confidence fields.
-2. **Bounding Box Calibration:** Address loose bounding boxes (IoU between 0.30 and 0.65) to prevent cropping leading or trailing digits.
-3. **Digit-Swap Checks:** Double-check fields flagged with high Character Error Rate (CER > 0.20) for single-digit transposition errors (e.g. `1080` vs `1800`).
-"""
-
-    with open(output_path, 'w', encoding='utf-8') as f:
-        f.write(md_content)
+    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(md)
 
     return output_path
